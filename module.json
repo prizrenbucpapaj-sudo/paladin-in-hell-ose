@@ -1,0 +1,60 @@
+{
+  "id": "paladin-in-hell-ose",
+  "title": "A Paladin in Hell — OSE Compendium",
+  "description": "Complete OSE conversion of 'A Paladin in Hell' (Monte Cook, TSR 1998, AD&D 2e) for Foundry VTT. Includes all monsters, NPCs, magic items, spells, abilities, random tables, and journal entries for every area of the adventure.",
+  "version": "1.0.0",
+  "compatibility": { "minimum": "11", "verified": "12" },
+  "authors": [{ "name": "OSE Conversion" }],
+  "packs": [
+    {
+      "name": "monsters",
+      "label": "Paladin in Hell – Monsters",
+      "path": "packs/monsters.db",
+      "type": "Actor",
+      "system": "ose"
+    },
+    {
+      "name": "characters",
+      "label": "Paladin in Hell – NPCs & Characters",
+      "path": "packs/characters.db",
+      "type": "Actor",
+      "system": "ose"
+    },
+    {
+      "name": "magic-items",
+      "label": "Paladin in Hell – Magic Items",
+      "path": "packs/magic-items.db",
+      "type": "Item",
+      "system": "ose"
+    },
+    {
+      "name": "spells",
+      "label": "Paladin in Hell – Spells",
+      "path": "packs/spells.db",
+      "type": "Item",
+      "system": "ose"
+    },
+    {
+      "name": "abilities",
+      "label": "Paladin in Hell – Abilities & Powers",
+      "path": "packs/abilities.db",
+      "type": "Item",
+      "system": "ose"
+    },
+    {
+      "name": "tables",
+      "label": "Paladin in Hell – Random Tables",
+      "path": "packs/tables.db",
+      "type": "RollTable"
+    },
+    {
+      "name": "journal",
+      "label": "Paladin in Hell – Journal",
+      "path": "packs/journal.db",
+      "type": "JournalEntry"
+    }
+  ],
+  "manifest": "https://raw.githubusercontent.com/prizrenbucpapaj-sudo/paladin-in-hell-ose/main/module.json",
+  "download": "https://github.com/prizrenbucpapaj-sudo/paladin-in-hell-ose/archive/refs/heads/main.zip",
+  "url": "https://github.com/prizrenbucpapaj-sudo/paladin-in-hell-ose"
+}
